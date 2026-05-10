@@ -1,0 +1,42 @@
+[
+  {
+    "task": "Create a JSON policy document that allows read-only access to a specific S3 bucket named 'my-company-logs'",
+    "format": "json"
+  },
+  {
+    "task": "Write a Python function that extracts the region from an AWS ARN string",
+    "format": "python"
+  },
+  {
+    "task": "Create a regular expression that validates AWS S3 bucket names according to naming conventions",
+    "format": "regex"
+  },
+  {
+    "task": "Generate a JSON CloudFormation template snippet that creates an EC2 security group allowing HTTP traffic on port 80",
+    "format": "json"
+  },
+  {
+    "task": "Write a Python function that converts AWS instance size notation (e.g., 't3.micro') to memory size in GB using a simple mapping",
+    "format": "python"
+  },
+  {
+    "task": "Create a regular expression that matches valid AWS availability zone identifiers (e.g., 'us-east-1a', 'eu-west-2b')",
+    "format": "regex"
+  },
+  {
+    "task": "Generate a JSON configuration for an AWS Lambda function with basic settings including runtime, handler, and timeout",
+    "format": "json"
+  },
+  {
+    "task": "Write a Python function that determines if an AWS resource ARN belongs to EC2 service",
+    "format": "python"
+  },
+  {
+    "task": "Create a regular expression that extracts the account ID from an AWS ARN string",
+    "format": "regex"
+  },
+  {
+    "task": "Generate a JSON object representing AWS tags for a production web server including environment, team, and cost center",
+    "format": "json"
+  }
+]
